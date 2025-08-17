@@ -1,0 +1,68 @@
+[
+  {
+    "title": "Clean Code",
+    "author": "Robert Martin",
+    "year": 2008,
+    "pages": 464
+  },
+  {
+    "title": "Design Patterns: Elements of Reusable Object-Oriented Software",
+    "author": "Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides",
+    "year": 1994,
+    "pages": 395
+  },
+  {
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt, David Thomas",
+    "year": 1999,
+    "pages": 352
+  },
+  {
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein",
+    "year": 1990,
+    "pages": 1292
+  },
+  {
+    "title": "Structure and Interpretation of Computer Programs",
+    "author": "Harold Abelson, Gerald Jay Sussman",
+    "year": 1985,
+    "pages": 657
+  },
+  {
+    "title": "JavaScript: The Good Parts",
+    "author": "Douglas Crockford",
+    "year": 2008,
+    "pages": 176
+  },
+  {
+    "title": "You Don't Know JS",
+    "author": "Kyle Simpson",
+    "year": 2014,
+    "pages": 72
+  },
+  {
+    "title": "Eloquent JavaScript",
+    "author": "Marijn Haverbeke",
+    "year": 2011,
+    "pages": 472
+  },
+  {
+    "title": "The Art of Computer Programming",
+    "author": "Donald Knuth",
+    "year": 1968,
+    "pages": 672
+  },
+  {
+    "title": "Refactoring: Improving the Design of Existing Code",
+    "author": "Martin Fowler",
+    "year": 1999,
+    "pages": 464
+  },
+  {
+    "title": "Code Complete",
+    "author": "Steve McConnell",
+    "year": 1993,
+    "pages": 914
+  }
+]
